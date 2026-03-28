@@ -1,0 +1,11 @@
+torch
+torchaudio
+chatterbox-tts
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+alembic
+python-multipart
+aiofiles
+peft

@@ -1,0 +1,7 @@
+/create-instructions a dockerised fastAPI application that has a vue.js typespript frontend. 
+
+The main aim of the app is to create and store voice profiles via 1 shot voice cloning. 
+
+Use voice profiles to generate audio clips through a text input field that appears once a voice profile is selected. 
+
+A landing page that lists voice profiles in the side bar and prompts users to select a profile be

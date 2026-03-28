@@ -1,0 +1,15 @@
+# Model weights — download once with scripts/download_model.py
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local test audio
+test-*.wav
+experiment
